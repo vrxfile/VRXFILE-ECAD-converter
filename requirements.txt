@@ -1,0 +1,6 @@
+# Dependencies for VRXFILE-ALTIUM-KICAD.py
+# Altium Designer v25 (.SchLib / .PcbLib) -> KiCad v10 (.kicad_sym / .pretty) Converter
+# Note: tkinter is included in the standard Python installation on Windows/macOS (on Linux: python3-tk).
+
+olefile>=0.47
+zstandard>=0.23.0
